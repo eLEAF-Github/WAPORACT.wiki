@@ -7,28 +7,50 @@ Increasing competition for and limited availability of water and land resources 
 
 This repo hosts tools to extract, interpret, analyse and visualize open-access geodata to improve water productivity. Currently, the focus is on data such as available in the FAO WaPOR database but also other open-access datasets will be considered in future. The tools in this repo can be used as building blocks to create customized services to target specific user needs.  
 
-## 1. Introduction
+## Contents
 
-1.1 [What is WAPOR](1. Introduction/1. What is WAPOR)  
-1.2 [WAPOR and WaterPIP](1. Introduction/2. WAPOR and WaterPIP)  
-1.3 [Related WAPOR Projects](1. Introduction/2. Related WAPOR Projects)  
-1.4 [WaporAct Install Instructions](1. Introduction/2. WaporAct Install Instructions) 
+### 1. Introduction
 
+#### 1.1 [What is WAPOR](https://github.com/eLEAF-Github/WAPORACT/wiki/1.-Introduction-1.-What-is-WAPOR)  
 
-## 2. The WaPORAct Package - WaPOR building blocks
+#### 1.2 [WAPOR and WaterPIP](https://github.com/eLEAF-Github/WAPORACT/wiki/1.-Introduction-2.-WAPOR-and-WaterPIP)  
 
-2.1 [Idea behind The WaPORAct Package](2. The WaPORAct Package/1. Idea behind The WaPORAct Package)    
-2.2 [WaPORAct Toolset](2. The WaPORAct Package/2. WaPORAct Toolset)    
-2.3 [Function and Class Descriptions](2. The WaPORAct Package/3. Function and Class Descriptions)  
-2.4 [Automated Folder Structure Explained](2. The WaPORAct Package/4. Automated Folder Structure Explained)  
+#### 1.3 [Related WAPOR Projects](https://github.com/eLEAF-Github/WAPORACT/wiki/1.-Introduction-3.-Related-WAPOR-Projects)  
 
-## 3. Theory
-
-3.1 [Basic Analytics](3. Theory/ 1. Basic Analytics)  
-3.2 [Performance Assessment Indicators (PAIs)](3. Theory/ 2. Performance Assessment Indicators)    
-3.3 [Crop Yield Factors](3. Theory/ 3. Crop Yield Factors)      
+#### 1.4 [WaporAct Install Instructions](https://github.com/eLEAF-Github/WAPORACT/wiki/1.-Introduction-4.-WaporAct-Install-Instructions) 
 
 
+### 2. The WaPORAct Package - WaPOR building blocks
+
+#### 2.1 [Idea behind The WaPORAct Package](https://github.com/eLEAF-Github/WAPORACT/wiki/2.-The-WaPORAct-Package-1.-Idea-behind-The-WaPORAct-Package)    
+
+#### 2.2 [WaPORAct Toolset](https://github.com/eLEAF-Github/WAPORACT/wiki/2.-The-WaPORAct-Package-2.-WaPORAct-Toolset)    
+
+#### 2.3 [Function and Class Descriptions](https://github.com/eLEAF-Github/WAPORACT/wiki/2.-The-WaPORAct-Package-3.-Function-and-Class-Descriptions)  
+
+#### 2.4 [Automated Folder Structure Explained](https://github.com/eLEAF-Github/WAPORACT/wiki/2.-The-WaPORAct-Package-4.-Automated-Folder-Structure-Explained)  
+
+
+### 3. Theory
+
+#### 3.1 [Basic Analytics](https://github.com/eLEAF-Github/WAPORACT/wiki/3.-Theory-1.-Basic-Analytics)  
+
+#### 3.2 [Performance Assessment Indicators (PAIs)](https://github.com/eLEAF-Github/WAPORACT/wiki/3.-Theory-2.-Performance-Assessment-Indicators)    
+
+#### 3.3 [Crop Yield Factors](https://github.com/eLEAF-Github/WAPORACT/wiki/3.-Theory-3.-Crop-Yield-Factors)      
+
+## Release Notes
+
+### 0.2
+
+- first version of the WaPORAct package as part of the waterpip project. Includes basic framework for producing actionable data in a repeatable and clear manner based of the available WAPOR datasets using generic tools. 
+
+## In Development 
+
+- screenshots to support installation wiki
+- functions to create static maps in plots.py
+- complex statistical analysis tutorial for waporact basics tutorials
+- crop yield factor pipeline
 
 
 ## Acknowledgement  
