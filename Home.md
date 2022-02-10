@@ -39,20 +39,6 @@ This repo hosts tools to extract, interpret, analyse and visualize open-access g
 
 #### 3.3 [Crop Yield Factors](https://github.com/eLEAF-Github/WAPORACT/wiki/3.-Theory-3.-Crop-Yield-Factors)      
 
-## Release Notes
-
-### 0.2
-
-- first version of the WaPORAct package as part of the waterpip project. Includes basic framework for producing actionable data in a repeatable and clear manner based of the available WAPOR datasets using generic tools. 
-
-## In Development 
-
-- screenshots to support installation wiki
-- functions to create static maps in plots.py
-- complex statistical analysis tutorial for waporact basics tutorials
-- crop yield factor pipeline
-
-
 ## Acknowledgement  
 This repo was developed by [eLEAF](https://www.eleaf.com) under the [WaterPIP project](https://waterpip.un-ihe.org/welcome-waterpip). The Water Productivity Improvement in Practice (WaterPIP) project is supported by the Directorate-General for International Cooperation (DGIS) of the Ministry of Foreign Affairs of the Netherlands under the IHE Delft Partnership Programme for Water and Development (DUPC2). WaterPIP aims to guide countries and water projects in Water Productivity concepts to reach 25% WP improvement in the agricultural sector using WaPOR. It is lead by [IHE Delft](https://www.un-ihe.org/) in partnership with [Wageningen University and Research Center (WUR)](https://www.wur.nl/), [MetaMeta](https://metameta.nl), [eLEAF](https://www.eleaf.com) and [FAO](https://www.fao.org).
 
