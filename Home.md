@@ -19,6 +19,7 @@ This repo hosts tools to extract, interpret, analyse and visualize open-access g
 
 #### 1.4 [WaporAct Install Instructions](https://github.com/eLEAF-Github/WAPORACT/wiki/1.-Introduction-4.-WaporAct-Install-Instructions) 
 
+#### 1.5 [Running WaporAct](https://github.com/eLEAF-Github/WAPORACT/wiki/1.-Introduction-5.-Running-WaporAct) 
 
 ### 2. The WaPORAct Package - WaPOR building blocks
 
